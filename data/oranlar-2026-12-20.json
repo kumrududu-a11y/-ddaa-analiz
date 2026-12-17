@@ -1,4 +1,1735 @@
 {
   "date": "2026-12-20",
-  "odds": {}
+  "odds": {
+    "8gcmyxs0odoopz7pmdwdby3o4": {
+      "Maç Sonucu MBS 1": [
+        {
+          "secenek": "1",
+          "oran": "2.12"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.80"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.68"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.12"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.80"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.68"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.00"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.88"
+        }
+      ],
+      "Çifte Şans MBS 1": [
+        {
+          "secenek": "1-X",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.19"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.36"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.19"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.36"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.39"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.56"
+        }
+      ],
+      "4,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.64"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.64"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.84"
+        }
+      ],
+      "1,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "2.67"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.67"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.87"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.41"
+        }
+      ],
+      "2,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "1.46"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.46"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.66"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.14"
+        }
+      ],
+      "3,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "1.09"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "3.58"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.09"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "3.58"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.29"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "3.78"
+        }
+      ],
+      "0,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "7.47"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "-"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "7.47"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "-"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "7.67"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "-"
+        }
+      ],
+      "1. Yarı 0,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.29"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.29"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.52"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.49"
+        }
+      ],
+      "1. Yarı 1,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "1.17"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.83"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.17"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.83"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.37"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "3.03"
+        }
+      ],
+      "1. Yarı 2,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.81"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.81"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "8.01"
+        }
+      ],
+      "1. Yarı Çifte Şans MBS 1": [
+        {
+          "secenek": "1-X",
+          "oran": "1.11"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.52"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.19"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.11"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.52"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.19"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.31"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.72"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.39"
+        }
+      ],
+      "1. Yarı Sonucu MBS 1": [
+        {
+          "secenek": "1",
+          "oran": "2.79"
+        },
+        {
+          "secenek": "X",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.39"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.79"
+        },
+        {
+          "secenek": "X",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.39"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.99"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.03"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.59"
+        }
+      ],
+      "2. Yarı Sonucu MBS 1": [
+        {
+          "secenek": "1",
+          "oran": "2.49"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.16"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.97"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.49"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.16"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.97"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.69"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.36"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.17"
+        }
+      ],
+      "Tek/Çift MBS 1": [
+        {
+          "secenek": "Tek",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.60"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.60"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.93"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.80"
+        }
+      ],
+      "Toplam Gol Aralığı MBS 1": [
+        {
+          "secenek": "0-1",
+          "oran": "2.61"
+        },
+        {
+          "secenek": "2-3",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "4-5",
+          "oran": "4.19"
+        },
+        {
+          "secenek": "6+",
+          "oran": "21.10"
+        },
+        {
+          "secenek": "0-1",
+          "oran": "2.61"
+        },
+        {
+          "secenek": "2-3",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "4-5",
+          "oran": "4.19"
+        },
+        {
+          "secenek": "6+",
+          "oran": "21.10"
+        },
+        {
+          "secenek": "0-1",
+          "oran": "2.81"
+        },
+        {
+          "secenek": "2-3",
+          "oran": "1.93"
+        },
+        {
+          "secenek": "4-5",
+          "oran": "4.39"
+        },
+        {
+          "secenek": "6+",
+          "oran": "21.30"
+        }
+      ],
+      "Karşılıklı Gol MBS 1": [
+        {
+          "secenek": "Var",
+          "oran": "1.68"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.65"
+        },
+        {
+          "secenek": "Var",
+          "oran": "1.68"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.65"
+        },
+        {
+          "secenek": "Var",
+          "oran": "1.88"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.85"
+        }
+      ],
+      "İlk Yarı/Maç Sonucu MBS 1": [
+        {
+          "secenek": "1/1",
+          "oran": "3.45"
+        },
+        {
+          "secenek": "X/1",
+          "oran": "5.11"
+        },
+        {
+          "secenek": "2/1",
+          "oran": "30.00"
+        },
+        {
+          "secenek": "1/X",
+          "oran": "13.15"
+        },
+        {
+          "secenek": "X/X",
+          "oran": "4.02"
+        },
+        {
+          "secenek": "2/X",
+          "oran": "13.55"
+        },
+        {
+          "secenek": "1/2",
+          "oran": "34.50"
+        },
+        {
+          "secenek": "X/2",
+          "oran": "6.11"
+        },
+        {
+          "secenek": "2/2",
+          "oran": "4.55"
+        },
+        {
+          "secenek": "1/1",
+          "oran": "3.45"
+        },
+        {
+          "secenek": "1/X",
+          "oran": "13.15"
+        },
+        {
+          "secenek": "1/2",
+          "oran": "34.50"
+        },
+        {
+          "secenek": "X/1",
+          "oran": "5.11"
+        },
+        {
+          "secenek": "X/X",
+          "oran": "4.02"
+        },
+        {
+          "secenek": "X/2",
+          "oran": "6.11"
+        },
+        {
+          "secenek": "2/1",
+          "oran": "30.00"
+        },
+        {
+          "secenek": "2/X",
+          "oran": "13.55"
+        },
+        {
+          "secenek": "2/2",
+          "oran": "4.55"
+        },
+        {
+          "secenek": "1/1",
+          "oran": "3.65"
+        },
+        {
+          "secenek": "1/X",
+          "oran": "13.35"
+        },
+        {
+          "secenek": "1/2",
+          "oran": "34.70"
+        },
+        {
+          "secenek": "X/1",
+          "oran": "5.31"
+        },
+        {
+          "secenek": "X/X",
+          "oran": "4.22"
+        },
+        {
+          "secenek": "X/2",
+          "oran": "6.31"
+        },
+        {
+          "secenek": "2/1",
+          "oran": "30.20"
+        },
+        {
+          "secenek": "2/X",
+          "oran": "13.75"
+        },
+        {
+          "secenek": "2/2",
+          "oran": "4.75"
+        }
+      ],
+      "Hnd. MS (0:2) MBS 1": [
+        {
+          "secenek": "1",
+          "oran": "10.80"
+        },
+        {
+          "secenek": "X",
+          "oran": "5.98"
+        },
+        {
+          "secenek": "+2h",
+          "oran": "-"
+        },
+        {
+          "secenek": "1",
+          "oran": "10.80"
+        },
+        {
+          "secenek": "X",
+          "oran": "5.98"
+        },
+        {
+          "secenek": "+2h",
+          "oran": "-"
+        },
+        {
+          "secenek": "1",
+          "oran": "11.00"
+        },
+        {
+          "secenek": "X",
+          "oran": "6.18"
+        },
+        {
+          "secenek": "+2h",
+          "oran": "-"
+        }
+      ],
+      "Hnd. MS (0:1) MBS 1": [
+        {
+          "secenek": "1",
+          "oran": "4.31"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.58"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.34"
+        },
+        {
+          "secenek": "1",
+          "oran": "4.31"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.58"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.34"
+        },
+        {
+          "secenek": "1",
+          "oran": "4.51"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.78"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.54"
+        }
+      ],
+      "Hnd. MS (1:0) MBS 1": [
+        {
+          "secenek": "+1h",
+          "oran": "1.18"
+        },
+        {
+          "secenek": "X",
+          "oran": "4.05"
+        },
+        {
+          "secenek": "2",
+          "oran": "6.01"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.18"
+        },
+        {
+          "secenek": "X",
+          "oran": "4.05"
+        },
+        {
+          "secenek": "2",
+          "oran": "6.01"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.38"
+        },
+        {
+          "secenek": "X",
+          "oran": "4.25"
+        },
+        {
+          "secenek": "2",
+          "oran": "6.21"
+        }
+      ],
+      "Maç Skoru MBS 1": [
+        {
+          "secenek": "0-0",
+          "oran": "6.83"
+        },
+        {
+          "secenek": "0-1",
+          "oran": "7.01"
+        },
+        {
+          "secenek": "0-2",
+          "oran": "12.35"
+        },
+        {
+          "secenek": "0-3",
+          "oran": "32.50"
+        },
+        {
+          "secenek": "0-4",
+          "oran": "115.00"
+        },
+        {
+          "secenek": "0-5",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "1-0",
+          "oran": "6.07"
+        },
+        {
+          "secenek": "1-1",
+          "oran": "4.88"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "9.52"
+        },
+        {
+          "secenek": "1-3",
+          "oran": "25.50"
+        },
+        {
+          "secenek": "1-4",
+          "oran": "90.00"
+        },
+        {
+          "secenek": "1-5",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "2-0",
+          "oran": "9.22"
+        },
+        {
+          "secenek": "2-1",
+          "oran": "8.26"
+        },
+        {
+          "secenek": "2-2",
+          "oran": "13.05"
+        },
+        {
+          "secenek": "2-3",
+          "oran": "38.50"
+        },
+        {
+          "secenek": "2-4",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "0-6",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "3-0",
+          "oran": "21.00"
+        },
+        {
+          "secenek": "3-1",
+          "oran": "18.80"
+        },
+        {
+          "secenek": "3-2",
+          "oran": "33.50"
+        },
+        {
+          "secenek": "3-3",
+          "oran": "80.00"
+        },
+        {
+          "secenek": "4-0",
+          "oran": "64.00"
+        },
+        {
+          "secenek": "4-1",
+          "oran": "57.00"
+        },
+        {
+          "secenek": "4-2",
+          "oran": "105.00"
+        },
+        {
+          "secenek": "5-0",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "5-1",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "6-0",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "Diğer",
+          "oran": "56.00"
+        },
+        {
+          "secenek": "1-0",
+          "oran": "6.07"
+        },
+        {
+          "secenek": "2-0",
+          "oran": "9.22"
+        },
+        {
+          "secenek": "2-1",
+          "oran": "8.26"
+        },
+        {
+          "secenek": "3-0",
+          "oran": "21.00"
+        },
+        {
+          "secenek": "3-1",
+          "oran": "18.80"
+        },
+        {
+          "secenek": "3-2",
+          "oran": "33.50"
+        },
+        {
+          "secenek": "4-0",
+          "oran": "64.00"
+        },
+        {
+          "secenek": "4-1",
+          "oran": "57.00"
+        },
+        {
+          "secenek": "4-2",
+          "oran": "105.00"
+        },
+        {
+          "secenek": "5-0",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "5-1",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "6-0",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "0-0",
+          "oran": "6.83"
+        },
+        {
+          "secenek": "1-1",
+          "oran": "4.88"
+        },
+        {
+          "secenek": "2-2",
+          "oran": "13.05"
+        },
+        {
+          "secenek": "3-3",
+          "oran": "80.00"
+        },
+        {
+          "secenek": "0-1",
+          "oran": "7.01"
+        },
+        {
+          "secenek": "0-2",
+          "oran": "12.35"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "9.52"
+        },
+        {
+          "secenek": "0-3",
+          "oran": "32.50"
+        },
+        {
+          "secenek": "1-3",
+          "oran": "25.50"
+        },
+        {
+          "secenek": "2-3",
+          "oran": "38.50"
+        },
+        {
+          "secenek": "0-4",
+          "oran": "115.00"
+        },
+        {
+          "secenek": "1-4",
+          "oran": "90.00"
+        },
+        {
+          "secenek": "2-4",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "0-5",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "1-5",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "0-6",
+          "oran": "130.00"
+        },
+        {
+          "secenek": "Diğer",
+          "oran": "56.00"
+        },
+        {
+          "secenek": "1-0",
+          "oran": "6.27"
+        },
+        {
+          "secenek": "2-0",
+          "oran": "9.42"
+        },
+        {
+          "secenek": "2-1",
+          "oran": "8.46"
+        },
+        {
+          "secenek": "3-0",
+          "oran": "21.20"
+        },
+        {
+          "secenek": "3-1",
+          "oran": "19.00"
+        },
+        {
+          "secenek": "3-2",
+          "oran": "33.70"
+        },
+        {
+          "secenek": "4-0",
+          "oran": "64.20"
+        },
+        {
+          "secenek": "4-1",
+          "oran": "57.20"
+        },
+        {
+          "secenek": "4-2",
+          "oran": "105.20"
+        },
+        {
+          "secenek": "5-0",
+          "oran": "130.20"
+        },
+        {
+          "secenek": "5-1",
+          "oran": "130.20"
+        },
+        {
+          "secenek": "6-0",
+          "oran": "130.20"
+        },
+        {
+          "secenek": "0-0",
+          "oran": "7.03"
+        },
+        {
+          "secenek": "1-1",
+          "oran": "5.08"
+        },
+        {
+          "secenek": "2-2",
+          "oran": "13.25"
+        },
+        {
+          "secenek": "3-3",
+          "oran": "80.20"
+        },
+        {
+          "secenek": "0-1",
+          "oran": "7.21"
+        },
+        {
+          "secenek": "0-2",
+          "oran": "12.55"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "9.72"
+        },
+        {
+          "secenek": "0-3",
+          "oran": "32.70"
+        },
+        {
+          "secenek": "1-3",
+          "oran": "25.70"
+        },
+        {
+          "secenek": "2-3",
+          "oran": "38.70"
+        },
+        {
+          "secenek": "0-4",
+          "oran": "115.20"
+        },
+        {
+          "secenek": "1-4",
+          "oran": "90.20"
+        },
+        {
+          "secenek": "2-4",
+          "oran": "130.20"
+        },
+        {
+          "secenek": "0-5",
+          "oran": "130.20"
+        },
+        {
+          "secenek": "1-5",
+          "oran": "130.20"
+        },
+        {
+          "secenek": "0-6",
+          "oran": "130.20"
+        },
+        {
+          "secenek": "Diğer",
+          "oran": "56.20"
+        }
+      ],
+      "İlk Gol MBS 1": [
+        {
+          "secenek": "1",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "Olmaz",
+          "oran": "8.30"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.99"
+        },
+        {
+          "secenek": "1",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "Olmaz",
+          "oran": "8.30"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.99"
+        },
+        {
+          "secenek": "1",
+          "oran": "1.93"
+        },
+        {
+          "secenek": "Olmaz",
+          "oran": "8.50"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.19"
+        }
+      ],
+      "MS ve 2,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "1 ve Alt",
+          "oran": "4.36"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "3.37"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "5.33"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "3.85"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "13.20"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "5.03"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "4.36"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "3.37"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "5.33"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "3.85"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "13.20"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "5.03"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "4.56"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "3.57"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "5.53"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "4.05"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "13.40"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "5.23"
+        }
+      ],
+      "MS ve 4,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "1 ve Alt",
+          "oran": "2.36"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "2.77"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "2.94"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "15.60"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "34.50"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "21.25"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "2.36"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "2.77"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "2.94"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "15.60"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "34.50"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "21.25"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "2.56"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "2.97"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "3.14"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "15.80"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "34.70"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "21.45"
+        }
+      ],
+      "MS ve 1,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "1 ve Alt",
+          "oran": "7.13"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "8.05"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "8.27"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "2.87"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "4.00"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "3.77"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "7.13"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "8.05"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "8.27"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "2.87"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "4.00"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "3.77"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "7.33"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "8.25"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "8.47"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "3.07"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "4.20"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "3.97"
+        }
+      ],
+      "MS ve 3,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "1 ve Alt",
+          "oran": "2.72"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "3.36"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "3.34"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "8.28"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "13.15"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "11.55"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "2.72"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "3.36"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "3.34"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "8.28"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "13.15"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "11.55"
+        },
+        {
+          "secenek": "1 ve Alt",
+          "oran": "2.92"
+        },
+        {
+          "secenek": "X ve Alt",
+          "oran": "3.56"
+        },
+        {
+          "secenek": "2 ve Alt",
+          "oran": "3.54"
+        },
+        {
+          "secenek": "1 ve Üst",
+          "oran": "8.48"
+        },
+        {
+          "secenek": "X ve Üst",
+          "oran": "13.35"
+        },
+        {
+          "secenek": "2 ve Üst",
+          "oran": "11.75"
+        }
+      ],
+      "1. Yarı Deplasman 0,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "1.36"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.15"
+        },
+        {
+          "secenek": "12+",
+          "oran": "-"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.36"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.15"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.56"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.35"
+        }
+      ],
+      "Ev Sahibi 1,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "1.32"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.25"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.32"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.25"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.52"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.45"
+        }
+      ],
+      "Ev Sahibi 2,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "5.54"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "5.54"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "5.74"
+        }
+      ],
+      "Ev Sahibi 0,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "2.94"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.16"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.94"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.16"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "3.14"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.36"
+        }
+      ],
+      "En Çok Gol Olacak Yarı MBS 1": [
+        {
+          "secenek": "1. Yarı",
+          "oran": "2.92"
+        },
+        {
+          "secenek": "Eşit",
+          "oran": "2.92"
+        },
+        {
+          "secenek": "2. Yarı",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "1. Yarı",
+          "oran": "2.92"
+        },
+        {
+          "secenek": "Eşit",
+          "oran": "2.92"
+        },
+        {
+          "secenek": "2. Yarı",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "1. Yarı",
+          "oran": "3.12"
+        },
+        {
+          "secenek": "Eşit",
+          "oran": "3.12"
+        },
+        {
+          "secenek": "2. Yarı",
+          "oran": "2.14"
+        }
+      ],
+      "Deplasman 2,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.31"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.31"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "-"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "7.51"
+        }
+      ],
+      "Deplasman 0,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "2.50"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.25"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.50"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.25"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.70"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.45"
+        }
+      ],
+      "Deplasman 1,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.68"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.68"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.88"
+        }
+      ],
+      "Ev Sahibi İki Yarıyı da Kazanır MBS 1": [
+        {
+          "secenek": "Evet",
+          "oran": "7.74"
+        },
+        {
+          "secenek": "Hayır",
+          "oran": "-"
+        },
+        {
+          "secenek": "Evet",
+          "oran": "7.74"
+        },
+        {
+          "secenek": "Hayır",
+          "oran": "-"
+        },
+        {
+          "secenek": "Evet",
+          "oran": "7.94"
+        }
+      ],
+      "1. Yarı Karşılıklı Gol MBS 1": [
+        {
+          "secenek": "Var",
+          "oran": "4.64"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "-"
+        },
+        {
+          "secenek": "Var",
+          "oran": "4.64"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "-"
+        },
+        {
+          "secenek": "Var",
+          "oran": "4.84"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "-"
+        }
+      ],
+      "Deplasman İki Yarıyı da Kazanır MBS 1": [
+        {
+          "secenek": "Evet",
+          "oran": "10.65"
+        },
+        {
+          "secenek": "Hayır",
+          "oran": "-"
+        },
+        {
+          "secenek": "Evet",
+          "oran": "10.65"
+        },
+        {
+          "secenek": "Hayır",
+          "oran": "-"
+        },
+        {
+          "secenek": "Evet",
+          "oran": "10.85"
+        }
+      ],
+      "1. Yarı Ev Sahibi 0,5 Alt/Üst MBS 1": [
+        {
+          "secenek": "Alt",
+          "oran": "1.47"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.92"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.47"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.92"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.67"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.12"
+        }
+      ]
+    }
+  }
 }
